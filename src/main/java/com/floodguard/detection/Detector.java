@@ -1,0 +1,1 @@
+package com.floodguard.detection; import org.bukkit.Location; import org.bukkit.Material; public interface Detector { String name(); DetectionResult analyze(DetectionContext context); default boolean observes(Material material){return true;} }

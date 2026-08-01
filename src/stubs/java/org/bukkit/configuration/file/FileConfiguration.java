@@ -1,0 +1,1 @@
+package org.bukkit.configuration.file; import java.util.*; public class FileConfiguration { public double getDouble(String p,double d){return d;} public int getInt(String p,int d){return d;} public boolean getBoolean(String p,boolean d){return d;} public String getString(String p,String d){return d;} public List<String> getStringList(String p){return List.of();} }

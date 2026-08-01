@@ -1,0 +1,1 @@
+package com.floodguard.manager; public enum MachineType { WATER_FLOODER, LAVA_FLOODER, ICE_FLOODER, FLYING_MACHINE, DISPENSER_FLOODER, UNKNOWN_MACHINE }

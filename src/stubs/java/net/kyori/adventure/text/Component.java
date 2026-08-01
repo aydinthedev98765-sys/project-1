@@ -1,0 +1,1 @@
+package net.kyori.adventure.text; public final class Component { private final String text; private Component(String t){text=t;} public static Component text(String text){return new Component(text);} public String toString(){return text;} }

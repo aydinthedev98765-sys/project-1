@@ -1,0 +1,1 @@
+package com.floodguard.detection; import com.floodguard.manager.*; public record DetectionResult(String detector,double confidence,ThreatLevel level,MachineProfile machine,int estimatedBlocks,String reason) { public static DetectionResult none(String name){return new DetectionResult(name,0,ThreatLevel.LOW,MachineProfile.unknown(),0,"No signal");} }

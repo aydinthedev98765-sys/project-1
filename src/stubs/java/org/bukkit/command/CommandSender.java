@@ -1,0 +1,1 @@
+package org.bukkit.command; import net.kyori.adventure.text.Component; public interface CommandSender { void sendMessage(String message); default void sendMessage(Component component){sendMessage(component.toString());} boolean hasPermission(String permission); }

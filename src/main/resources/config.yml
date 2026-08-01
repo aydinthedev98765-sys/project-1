@@ -1,0 +1,18 @@
+enabled-worlds: []
+detection:
+  confirmation-confidence: 0.82
+  fluid-burst-threshold: 24
+  machine-burst-threshold: 12
+containment:
+  cancel-fluid-spread: true
+  disable-pistons: true
+  disable-dispensers: true
+rollback:
+  batch-size: 128
+performance:
+  work-per-tick: 256
+messages:
+  prefix: "§b[FloodGuard]§r "
+logging:
+  json: true
+  sqlite: true

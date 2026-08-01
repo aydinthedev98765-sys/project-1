@@ -1,0 +1,19 @@
+name: FloodGuard
+version: 1.0.0
+main: com.floodguard.FloodGuardPlugin
+api-version: '1.21'
+author: OpenAI
+softdepend: [CoreProtect, WorldGuard, GriefPrevention, LuckPerms, DiscordSRV, PlaceholderAPI, Lands, Towny]
+commands:
+  floodguard:
+    description: Flood Guard administration command
+    usage: /floodguard help
+    aliases: [fg]
+permissions:
+  floodguard.admin: {default: op}
+  floodguard.staff: {default: op}
+  floodguard.inspect: {default: op}
+  floodguard.rollback: {default: op}
+  floodguard.reload: {default: op}
+  floodguard.export: {default: op}
+  floodguard.api: {default: op}

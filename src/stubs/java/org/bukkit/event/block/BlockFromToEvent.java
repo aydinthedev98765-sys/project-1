@@ -1,0 +1,1 @@
+package org.bukkit.event.block; import org.bukkit.block.Block; import org.bukkit.event.*; public class BlockFromToEvent extends Event implements Cancellable { public Block getBlock(){return null;} public Block getToBlock(){return null;} public void setCancelled(boolean c){} public boolean isCancelled(){return false;} }

@@ -1,0 +1,2 @@
+CREATE TABLE IF NOT EXISTS incidents (id TEXT PRIMARY KEY, created_at TEXT NOT NULL, world TEXT NOT NULL, x INTEGER NOT NULL, y INTEGER NOT NULL, z INTEGER NOT NULL, confidence REAL NOT NULL, threat_level TEXT NOT NULL, status TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS rollback_history (id TEXT PRIMARY KEY, incident_id TEXT NOT NULL, restored_blocks INTEGER NOT NULL, completed_at TEXT);

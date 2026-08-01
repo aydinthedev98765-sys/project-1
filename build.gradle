@@ -1,0 +1,45 @@
+plugins {
+    id 'java'
+}
+
+group = 'com.floodguard'
+version = '1.1.0'
+
+java {
+    withJavadocJar()
+    withSourcesJar()
+}
+
+sourceSets {
+    stubs { java.srcDir 'src/stubs/java' }
+    test { java.srcDir 'src/test/java' }
+}
+
+dependencies {
+    compileOnly sourceSets.stubs.output
+    testImplementation sourceSets.main.output
+    testImplementation sourceSets.stubs.output
+    if (project.findProperty('paperApi') == 'true') {
+        compileOnly 'io.papermc.paper:paper-api:1.21.8-R0.1-SNAPSHOT'
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 21
+}
+
+tasks.named('jar') {
+    dependsOn tasks.named('compileJava')
+    exclude('org/bukkit/**', 'net/kyori/**')
+}
+
+tasks.named('test') {
+    dependsOn tasks.named('testClasses')
+    doLast {
+        javaexec {
+            classpath = sourceSets.test.runtimeClasspath
+            mainClass = 'com.floodguard.TestHarness'
+        }
+    }
+}

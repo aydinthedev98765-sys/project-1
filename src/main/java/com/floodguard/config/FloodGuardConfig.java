@@ -1,0 +1,5 @@
+package com.floodguard.config;
+import org.bukkit.World; import org.bukkit.configuration.file.FileConfiguration; import org.bukkit.plugin.java.JavaPlugin; import java.util.*;
+/** Typed configuration facade with safe defaults. */
+public final class FloodGuardConfig { private final JavaPlugin plugin; public FloodGuardConfig(JavaPlugin plugin){this.plugin=plugin;} public void reload(){plugin.reloadConfig();} private FileConfiguration c(){return plugin.getConfig();}
+ public double confirmationConfidence(){return c().getDouble("detection.confirmation-confidence",0.82);} public int workPerTick(){return c().getInt("performance.work-per-tick",256);} public int rollbackBatchSize(){return c().getInt("rollback.batch-size",128);} public boolean containmentFluid(){return c().getBoolean("containment.cancel-fluid-spread",true);} public boolean containmentPistons(){return c().getBoolean("containment.disable-pistons",true);} public boolean worldEnabled(World w){List<String> worlds=c().getStringList("enabled-worlds"); return worlds.isEmpty()||worlds.contains(w.getName());} public String prefix(){return c().getString("messages.prefix","§b[FloodGuard]§r ");} }

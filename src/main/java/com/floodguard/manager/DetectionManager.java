@@ -1,0 +1,1 @@
+package com.floodguard.manager; import com.floodguard.detection.Detector; import java.util.List; public interface DetectionManager { void registerDetector(Detector detector); List<Detector> detectors(); }

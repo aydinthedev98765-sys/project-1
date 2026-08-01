@@ -1,0 +1,1 @@
+package com.floodguard.detection; import org.bukkit.Location; import org.bukkit.Material; import java.time.Instant; public record DetectionContext(Location location, Material material, String trigger, Instant timestamp) {}

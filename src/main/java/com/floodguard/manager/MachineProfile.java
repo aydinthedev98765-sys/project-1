@@ -1,0 +1,1 @@
+package com.floodguard.manager; public record MachineProfile(MachineType type,int width,int height,String direction,double speed,int pistons,int observers,int dispensers,int slimeBlocks,int honeyBlocks,double throughput) { public static MachineProfile unknown(){return new MachineProfile(MachineType.UNKNOWN_MACHINE,0,0,"UNKNOWN",0,0,0,0,0,0,0);} }

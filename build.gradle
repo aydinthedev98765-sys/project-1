@@ -1,0 +1,15 @@
+plugins { id 'java' }
+
+group = 'com.floodguard'
+version = '1.0.0'
+
+java { withJavadocJar(); withSourcesJar() }
+
+dependencies {
+    compileOnly 'io.papermc.paper:paper-api:1.21.8-R0.1-SNAPSHOT'
+    testImplementation platform('org.junit:junit-bom:5.10.3')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+}
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8'; options.release = 21 }
+test { useJUnitPlatform() }

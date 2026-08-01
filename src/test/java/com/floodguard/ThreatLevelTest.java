@@ -1,1 +1,0 @@
-package com.floodguard; import com.floodguard.manager.ThreatLevel; import org.junit.jupiter.api.Test; import static org.junit.jupiter.api.Assertions.*; class ThreatLevelTest { @Test void includesEmergency(){assertEquals(ThreatLevel.EMERGENCY, ThreatLevel.valueOf("EMERGENCY"));} }

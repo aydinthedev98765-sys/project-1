@@ -1,0 +1,1 @@
+package org.bukkit.event.block; import org.bukkit.block.*; import org.bukkit.event.*; public class BlockFormEvent extends Event implements Cancellable { public Block getBlock(){return null;} public BlockState getNewState(){return null;} public void setCancelled(boolean c){} public boolean isCancelled(){return false;} }

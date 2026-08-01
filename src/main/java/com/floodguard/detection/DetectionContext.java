@@ -1,1 +1,7 @@
-package com.floodguard.detection; import org.bukkit.Location; import org.bukkit.Material; import java.time.Instant; public record DetectionContext(Location location, Material material, String trigger, Instant timestamp) {}
+package com.floodguard.detection;
+
+import java.time.Instant;
+import org.bukkit.Location;
+import org.bukkit.Material;
+
+public record DetectionContext(Location location, Material material, String trigger, Instant timestamp, int chunkBurstCount) {}

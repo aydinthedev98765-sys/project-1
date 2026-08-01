@@ -1,0 +1,1 @@
+package org.bukkit.event.block; import org.bukkit.block.Block; import org.bukkit.event.*; import org.bukkit.inventory.ItemStack; public class BlockDispenseEvent extends Event implements Cancellable { public Block getBlock(){return null;} public ItemStack getItem(){return null;} public void setCancelled(boolean c){} public boolean isCancelled(){return false;} }

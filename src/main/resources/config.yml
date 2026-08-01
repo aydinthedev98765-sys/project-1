@@ -1,9 +1,12 @@
 enabled-worlds: []
 detection:
   confirmation-confidence: 0.82
+  fluid-burst-threshold: 24
+  machine-burst-threshold: 12
 containment:
   cancel-fluid-spread: true
   disable-pistons: true
+  disable-dispensers: true
 rollback:
   batch-size: 128
 performance:
